@@ -9,11 +9,31 @@ export default function Research() {
 
   const publications = [
     {
+      title: 'Generative AI–enabled discovery of a CDK2-biased inhibitor for colorectal cancer',
+      journal: 'Research Square (preprint)',
+      date: '2026',
+      volume: 'Version 1',
+      authors: 'Anuraj Nayarisseri, Khushboo Sharma, Radhika Swami, Sajal Suhane, Smita Suhane et al.',
+      description: 'Generative AI-to-experiment framework for designing a selective CDK2 inhibitor, combining a variational autoencoder, a generative adversarial network, and reinforcement learning. Preprint, not yet peer reviewed.',
+      tags: ['Generative AI', 'Reinforcement Learning', 'Drug Discovery'],
+      url: 'https://doi.org/10.21203/rs.3.rs-10223542/v1',
+    },
+    {
+      title: 'Deep Edge-Aware Post-Processing for JPEG Enhancement: CNN-Based Artifact Reduction and Image Quality Restoration',
+      journal: 'International Journal of Online and Biomedical Engineering (iJOE)',
+      date: '2026',
+      volume: 'Volume 22, Issue 8',
+      authors: 'Nupur, Nishant Kumar, Sajal Suhane, Rama Krishna Yellapragada, Ketan Anand',
+      description: 'CNN-based framework that removes JPEG compression artifacts while preserving edges, pairing a super-resolution backbone with an edge-detection-guided loss.',
+      tags: ['Deep Learning', 'Computer Vision', 'Image Restoration'],
+      url: 'https://doi.org/10.3991/ijoe.v22i08.62380',
+    },
+    {
       title: 'AI-Driven Optimization of Bio-Energy Systems: Models for Resource Assessment and Emission Reduction',
       journal: 'Applied Chemical Engineering',
       date: '2025',
       volume: 'Volume 9, Issue 1',
-      authors: 'Rushali Rajaram Katkar, Sajal Suhane, Smita Suhane, S. Sugumaran, Santosh Bhauso Takale, Surekha Dehu Khetree, Shyamsing Thakur, Shital Yashwant Waware, Anant Sidhappa Kurhade',
+      authors: 'Sajal Suhane, Rushali Rajaram Katkar, Smita Suhane, S. Sugumaran, Santosh Bhauso Takale, Surekha Dehu Khetree, Shyamsing Thakur, Shital Yashwant Waware, Anant Sidhappa Kurhade',
       description: 'Systematic study on AI-driven models for optimizing bio-energy systems, focusing on resource assessment and emission reduction strategies using machine learning techniques.',
       tags: ['AI/ML', 'Bio-Energy', 'Optimization', 'Emission Reduction'],
       url: 'https://ace.as-pub.com/index.php/ACE/article/view/5837',
@@ -174,7 +194,7 @@ export default function Research() {
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-2">
               Publications
             </h2>
-            <p className="text-slate-400">Peer-reviewed research contributions ({publications.length} papers)</p>
+            <p className="text-slate-400">Research papers and preprints ({publications.length})</p>
           </div>
 
           <div className="space-y-6">
