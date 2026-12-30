@@ -73,8 +73,8 @@ export default function Research() {
       title: 'Distributed Operational Store',
       company: 'Goldman Sachs – Intern',
       period: 'Jun 2022 – Aug 2022',
-      description: 'Engineered core components of a distributed operational store processing 3B+ events per second across Risk & Finance teams.',
-      challenge: 'Operational store handling billions of data points per second lacked observability and had ingestion timeout issues.',
+      description: 'Engineered core components of a distributed operational store processing 3B+ events per day across Risk & Finance teams.',
+      challenge: 'Operational store handling billions of data points per day lacked observability and had ingestion timeout issues.',
       solution: [
         'Engineered core distributed store components for Risk & Finance',
         'Designed Kibana dashboards using live API metrics',

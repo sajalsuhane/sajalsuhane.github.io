@@ -56,7 +56,7 @@ const experience = [
     division: 'Controllers Division',
     period: 'Jun 2022 – Aug 2022',
     achievements: [
-      'Engineered core components of a distributed operational store processing 3B+ events/sec for Risk & Finance',
+      'Engineered core components of a distributed operational store processing 3B+ events/day for Risk & Finance',
       'Built a queuing-based ingestion POC with 31.7% efficiency improvement',
     ],
     tags: ['Kafka', 'Kibana', 'Elasticsearch', 'Java'],
