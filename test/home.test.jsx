@@ -57,7 +57,7 @@ describe('Home', () => {
       screen.getByRole('heading', { name: /AI Guild \(Spotify org model\)/i })
     ).toBeInTheDocument()
     expect(screen.getByText(/internal ai forum/i)).toBeInTheDocument()
-    expect(screen.getByText('~60%')).toBeInTheDocument()
+    expect(screen.getByText('40%')).toBeInTheDocument()
     expect(screen.getByText('30 → 18 days')).toBeInTheDocument()
   })
 

@@ -33,7 +33,7 @@ const experience = [
     achievements: [
       'Led the Sybase IQ → Snowflake migration, demising the legacy on-prem stack and eliminating on-prem storage dependencies',
       'Architected the replacement platform: Kubernetes-backed Spring Boot microservices with event-driven ingestion, retaining all existing API contracts',
-      'Founded and led the team’s AI Guild (Spotify org model), shipping reusable AI skills and cloud-migration playbooks that lifted productivity ~60% and cut L-size ticket delivery from 30 to 18 days',
+      'Founded and led the team’s AI Guild (Spotify org model), shipping reusable AI skills and cloud-migration playbooks that cut L-size ticket delivery time 40%, from 30 to 18 days',
       'Directed system design, roadmap planning, and cross-organizational stakeholder alignment',
     ],
     tags: ['Kubernetes', 'Snowflake', 'Spring Boot', 'Contour HTTPProxy'],
@@ -86,8 +86,8 @@ const techStack = ['Java', 'Python', 'Kubernetes', 'AWS', 'Snowflake', 'Spark']
 
 const aiLeadership = {
   metrics: [
-    { value: '~60%', label: 'Team Productivity Gain', detail: 'From shared AI skills, playbooks & workflows' },
-    { value: '30 → 18 days', label: 'L-Size Ticket Delivery', detail: 'Avg. cycle time for a large t-shirt JIRA, ~40% faster' },
+    { value: '40%', label: 'Drop in Large-Ticket Delivery Time', detail: 'From shared AI skills, playbooks & workflows' },
+    { value: '30 → 18 days', label: 'L-Size Ticket Delivery', detail: 'Avg. cycle time for a large t-shirt JIRA' },
   ],
   initiatives: [
     {
