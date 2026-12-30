@@ -13,21 +13,33 @@ const stats = [
 
 const experience = [
   {
-    role: 'Software Developer – Associate',
+    role: 'Vice President',
     company: 'Goldman Sachs',
     division: 'Tech Lead, 10-member team',
-    period: 'Dec 2024 – Present',
+    period: 'Nov 2026 – Present',
     current: true,
+    achievements: [
+      'Lead AI initiatives and system design for a high-performance calculation platform',
+      'Set the technical roadmap for system resilience and execution speed',
+      'Champion event-driven orchestration to improve operational efficiency',
+    ],
+    tags: ['System Design', 'Event-Driven', 'AI Initiatives'],
+  },
+  {
+    role: 'Associate',
+    company: 'Goldman Sachs',
+    division: 'Tech Lead, 10-member team',
+    period: 'Dec 2024 – Nov 2026',
     achievements: [
       'Led the Sybase IQ → Snowflake migration, demising the legacy on-prem stack and eliminating on-prem storage dependencies',
       'Architected the replacement platform: Kubernetes-backed Spring Boot microservices with event-driven ingestion, retaining all existing API contracts',
-      'Founded and lead the team’s AI Guild (Spotify org model), shipping reusable AI skills and cloud-migration playbooks that lifted productivity ~60% and cut L-size ticket delivery from 30 to 18 days',
+      'Founded and led the team’s AI Guild (Spotify org model), shipping reusable AI skills and cloud-migration playbooks that lifted productivity ~60% and cut L-size ticket delivery from 30 to 18 days',
       'Directed system design, roadmap planning, and cross-organizational stakeholder alignment',
     ],
     tags: ['Kubernetes', 'Snowflake', 'Spring Boot', 'Contour HTTPProxy'],
   },
   {
-    role: 'Software Developer – Analyst',
+    role: 'Analyst',
     company: 'Goldman Sachs',
     division: 'CFOSS Division',
     period: 'Jun 2023 – Dec 2024',
@@ -123,7 +135,7 @@ export default function Home() {
               </h1>
 
               <p className="text-xl sm:text-2xl text-slate-300 mb-4 max-w-2xl font-normal">
-                Software Engineer at Goldman Sachs
+                Vice President at Goldman Sachs
               </p>
               <p className="text-base sm:text-lg text-slate-400 mb-10 max-w-2xl">
                 Distributed systems, cloud-native architecture &amp; AI-driven engineering
@@ -409,7 +421,7 @@ export default function Home() {
               Hiring for distributed systems or platform work?
             </h2>
             <p className="text-slate-400 text-lg mb-8 max-w-xl mx-auto">
-              I&apos;m a software engineer at Goldman Sachs in Dallas &mdash; happy to talk about platform, data, or infra roles.
+              I&apos;m a Vice President and tech lead at Goldman Sachs in Dallas &mdash; happy to talk about platform, data, or infra roles.
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-3 mb-8">

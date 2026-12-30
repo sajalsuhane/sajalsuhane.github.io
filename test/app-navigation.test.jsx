@@ -30,7 +30,7 @@ describe('app navigation', () => {
   it('redirects the legacy /about path to Home', () => {
     renderAt('/about')
     expect(
-      screen.getAllByText(/Software Engineer at Goldman Sachs/i).length
+      screen.getAllByText(/Vice President at Goldman Sachs/i).length
     ).toBeGreaterThan(0)
   })
 })

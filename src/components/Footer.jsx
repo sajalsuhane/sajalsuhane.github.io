@@ -15,7 +15,7 @@ export default function Footer() {
               Sajal Suhane
             </h3>
             <p className="text-sm text-slate-400">
-              Software Engineer at Goldman Sachs &middot; Dallas, TX
+              Vice President at Goldman Sachs &middot; Dallas, TX
             </p>
           </div>
 

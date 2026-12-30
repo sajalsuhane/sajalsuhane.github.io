@@ -24,7 +24,7 @@ describe('routes', () => {
 
   it('unknown paths redirect to Home instead of a dead end', () => {
     renderAt('/this-page-does-not-exist')
-    expect(screen.getAllByText(/Software Engineer at Goldman Sachs/i).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/Vice President at Goldman Sachs/i).length).toBeGreaterThan(0)
   })
 
   it('every page exposes exactly one main landmark for the skip link', () => {

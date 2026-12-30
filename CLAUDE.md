@@ -1,6 +1,6 @@
 # Portfolio — sajalsuhane.github.io
 
-Personal portfolio for Sajal Suhane (software engineer at Goldman Sachs).
+Personal portfolio for Sajal Suhane (Vice President at Goldman Sachs).
 A small React SPA that is **prerendered to static HTML at build time** for SEO,
 then hydrated in the browser. Served by GitHub Pages from the `master` branch root.
 

@@ -7,7 +7,7 @@ describe('prerender entry', () => {
   it('renders the home route with real content, no browser APIs', () => {
     const html = render('/')
     expect(html).toContain('Sajal Suhane')
-    expect(html).toContain('Software Engineer at Goldman Sachs')
+    expect(html).toContain('Vice President at Goldman Sachs')
     expect(html).toContain('Download Resume')
     expect(html).toContain('id="main"')
   })

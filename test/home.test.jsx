@@ -31,7 +31,7 @@ describe('Home', () => {
   it('sets the document title for client-side navigation', () => {
     renderHome()
     expect(document.title).toBe(
-      'Sajal Suhane — Software Engineer at Goldman Sachs'
+      'Sajal Suhane — Vice President at Goldman Sachs'
     )
   })
 
@@ -59,5 +59,17 @@ describe('Home', () => {
     expect(screen.getByText(/internal ai forum/i)).toBeInTheDocument()
     expect(screen.getByText('~60%')).toBeInTheDocument()
     expect(screen.getByText('30 → 18 days')).toBeInTheDocument()
+  })
+
+  it('shows the Goldman Sachs progression with Vice President as the only current role', () => {
+    renderHome()
+
+    const roles = screen
+      .getAllByRole('heading', { level: 3 })
+      .map((h) => h.textContent)
+      .filter((t) => ['Vice President', 'Associate', 'Analyst'].includes(t))
+    expect(roles).toEqual(['Vice President', 'Associate', 'Analyst'])
+    expect(screen.getAllByText(/– Present$/)).toHaveLength(1)
+    expect(screen.getByText('Nov 2026 – Present')).toBeInTheDocument()
   })
 })

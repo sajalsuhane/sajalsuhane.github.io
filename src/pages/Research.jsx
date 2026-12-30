@@ -34,7 +34,7 @@ export default function Research() {
     {
       title: 'Cloud-Native Platform Overhaul',
       company: 'Goldman Sachs – Associate',
-      period: 'Dec 2024 – Present',
+      period: 'Dec 2024 – Nov 2026',
       description: 'Led the transformation of a legacy Sybase IQ–based operational store into a cloud-native architecture, serving as Tech Lead for a 10-member team directing system design, roadmap planning, and cross-organizational stakeholder alignment.',
       challenge: 'Legacy Sybase IQ operational store with on-prem storage dependencies, high costs, and slow query execution times.',
       solution: [
